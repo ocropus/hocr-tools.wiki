@@ -1,3 +1,13 @@
+# hocr-wordfreq
+
+The easiest is now to just use
+```
+hocr-wordfreq
+```
+see [hocr-wordfreq](https://github.com/tmbdev/hocr-tools#hocr-wordfreq).
+
+# alternative way (may still work)
+
 It is possible to calculate the [word frequencies](https://en.wikipedia.org/wiki/Word_lists_by_frequency) of a hocr-file with just some standard command line programs.
 
 ## 1. Text extraction
